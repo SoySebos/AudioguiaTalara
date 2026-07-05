@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Audioguía Talara</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Fondo oscuro -->
+    <div class="overlay"></div>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <button id="menuBtn">
+
+            ☰
+
+        </button>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+    <!-- HERO -->
+    <section class="hero">
+
+    <h1>Audioguía Talara</h1>
+
+    <p>
+        Descubre la historia y cultura de Talara mediante audioguías.
+    </p>
+
+    <input
+        type="text"
+        id="buscar"
+        placeholder="🔍 Buscar audioguía...">
+
+</section>
+
+<section id="contenedorAudioguias">
+
+</section>
+
+</main>
+
+    <!-- ================= MENÚ ================= -->
+
+    <aside id="menuLateral">
+
+        <div class="menu">
+
+            <h2>Opciones</h2>
+
+            <button id="inicioBtn">
+
+                🏠 Inicio
+
+            </button>
+
+            <button id="ajustesBtn">
+
+                ⚙ Ajustes
+
+            </button>
+
+            <button id="acercaBtn">
+
+                ℹ Acerca de
+
+            </button>
+
+            <button id="cerrarMenu">
+
+                ✖ Cerrar
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= LOGIN ================= -->
+
+    <div id="loginModal">
+
+        <div class="login">
+
+            <h2>Administrador</h2>
+
+            <p>Ingrese la contraseña</p>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Contraseña">
+
+            <button id="entrar">
+
+                Entrar
+
+            </button>
+
+            <button id="cancelar">
+
+                Cancelar
+
+            </button>
+
+            <p id="errorLogin"></p>
+
+        </div>
+
+    </div>
+
+    <!-- ================= PANEL ADMIN ================= -->
+
+    <div id="panelAdmin">
+
+        <div class="panel">
+
+            <div id="formularioAudioguia">
+
+    <h2>Nueva Audioguía</h2>
+
+    <input type="text" id="titulo" placeholder="Nombre del lugar">
+
+    <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+    <input type="file" id="imagen" accept="image/*">
+
+    <input type="file" id="audio" accept="audio/*">
+
+    <button id="subirAudioguia">
+        Subir Audioguía
+    </button>
+
+    <progress id="progreso" value="0" max="100"></progress>
+
+</div>
+
+<button id="nuevoAudioguia">
+
+    ➕ Nueva Audioguía
+
+</button>
+
+<button id="administrarAudioguias">
+
+    🗑 Administrar Audioguías
+
+</button>
+
+<button id="cerrarPanel">
+
+    Cerrar
+
+</button>
+
+        </div>
+
+    </div>
+
+    <!-- ================= REPRODUCTOR ================= -->
+
+    <footer id="reproductor">
+
+        <div class="info">
+
+            <h3 id="tituloActual">
+
+                Ningún audio seleccionado
+
+            </h3>
+
+        </div>
+
+        <audio
+            id="player"
+            controls>
+
+        </audio>
+
+    </footer>
+
+    <!-- ============== FIREBASE ============== -->
+
+<script type="module" src="firebase.js"></script>
+
+<!-- ============== SUPABASE ============== -->
+
+<script type="module" src="supabase.js"></script>
+
+<!-- ============== APP ============== -->
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>

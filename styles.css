@@ -1,0 +1,719 @@
+    /* ===========================================
+    AUDIOGUÍA TALARA
+    Styles.css
+    =========================================== */
+
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:'Poppins',sans-serif;
+    }
+
+    html{
+        scroll-behavior:smooth;
+    }
+
+    body{
+
+        min-height:100vh;
+
+        background-image: url("assets/fondo.jpg");
+
+        background-size:cover;
+
+        background-position:center;
+
+        background-repeat:no-repeat;
+
+        background-attachment:fixed;
+
+        color:white;
+
+        overflow-x:hidden;
+
+        position:relative;
+
+    }
+
+    /* Oscurece el fondo */
+
+    .overlay{
+
+        position:fixed;
+
+        inset:0;
+
+        background:rgba(0,0,0,.45);
+
+        backdrop-filter:blur(3px);
+
+        z-index:-1;
+
+    }
+
+    /* =========================
+            HEADER
+    ========================= */
+
+    header{
+
+        position:fixed;
+
+        top:0;
+
+        left:0;
+
+        width:100%;
+
+        display:flex;
+
+        justify-content:flex-end;
+
+        align-items:center;
+
+        padding:20px;
+
+        z-index:999;
+
+    }
+
+    #menuBtn{
+
+        width:60px;
+
+        height:60px;
+
+        border:none;
+
+        border-radius:18px;
+
+        background:rgba(255,255,255,.15);
+
+        backdrop-filter:blur(18px);
+
+        color:white;
+
+        font-size:28px;
+
+        cursor:pointer;
+
+        transition:.3s;
+
+    }
+
+    #menuBtn:hover{
+
+        transform:scale(1.08);
+
+        background:rgba(255,255,255,.25);
+
+    }
+
+    /* =========================
+            HERO
+    ========================= */
+
+    .hero{
+
+        height:100vh;
+
+        display:flex;
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        align-items:center;
+
+        text-align:center;
+
+        padding:20px;
+
+    }
+
+    .hero h1{
+
+        font-size:60px;
+
+        font-weight:700;
+
+        margin-bottom:35px;
+
+        letter-spacing:3px;
+
+        text-shadow:0 5px 15px rgba(0,0,0,.5);
+
+    }
+
+    /* =========================
+        BUSCADOR
+    ========================= */
+
+    #buscar{
+
+        width:min(90%,650px);
+
+        padding:18px 25px;
+
+        border:none;
+
+        outline:none;
+
+        border-radius:50px;
+
+        background:rgba(255,255,255,.15);
+
+        backdrop-filter:blur(18px);
+
+        color:white;
+
+        font-size:18px;
+
+        box-shadow:0 10px 30px rgba(0,0,0,.35);
+
+        transition:.3s;
+
+    }
+
+    #buscar::placeholder{
+
+        color:white;
+
+    }
+
+    #buscar:focus{
+
+        transform:scale(1.03);
+
+        background:rgba(255,255,255,.25);
+
+    }
+
+    /* =========================
+    CONTENEDOR AUDIOGUIAS
+    ========================= */
+
+    #contenedorAudioguias{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:auto;
+
+    margin-top:-120px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:40px 40px 180px;
+
+}
+
+    /* =========================
+        TARJETAS
+    ========================= */
+
+    .card{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    width: 700px;
+    margin: 25px auto;
+
+    padding: 20px;
+
+    border-radius: 18px;
+}
+
+    .card:hover{
+
+        transform:translateY(-8px);
+
+    }
+
+    .card img{
+    width: 170px;
+    height: 170px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+
+    flex-shrink: 0;
+}
+
+    .card .info{
+    flex: 1;
+    min-width: 0;
+}
+
+    .card h3{
+
+        margin-bottom:10px;
+
+        font-size:22px;
+
+    }
+
+    .card .info p{
+    margin: 10px 0 20px;
+    line-height: 1.6;
+    color: #ddd;
+
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+}
+    .card button{
+
+    width:160px;
+
+    margin-top:15px;
+
+    padding:10px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#0099ff;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.card button:hover{
+
+    background:#0077dd;
+
+}
+    /* ===========================================
+            MENÚ LATERAL
+    =========================================== */
+
+    #menuLateral{
+
+        position:fixed;
+
+        top:0;
+
+        right:-340px;
+
+        width:320px;
+
+        height:100vh;
+
+        background:rgba(20,20,20,.55);
+
+        backdrop-filter:blur(25px);
+
+        transition:.4s;
+
+        z-index:9999;
+
+        box-shadow:-10px 0 30px rgba(0,0,0,.4);
+
+    }
+
+    #menuLateral.activo{
+
+        right:0;
+
+    }
+
+    .menu{
+
+        display:flex;
+
+        flex-direction:column;
+
+        padding:30px;
+
+    }
+
+    .menu h2{
+
+        margin-bottom:35px;
+
+        text-align:center;
+
+        font-size:30px;
+
+        font-weight:600;
+
+    }
+
+    .menu button{
+
+        margin-bottom:18px;
+
+        padding:18px;
+
+        border:none;
+
+        border-radius:18px;
+
+        cursor:pointer;
+
+        color:white;
+
+        font-size:18px;
+
+        background:rgba(255,255,255,.12);
+
+        backdrop-filter:blur(20px);
+
+        transition:.3s;
+
+    }
+
+    .menu button:hover{
+
+        background:rgba(255,255,255,.22);
+
+        transform:translateX(-8px);
+
+    }
+
+    /* ===========================================
+            LOGIN
+    =========================================== */
+
+    #loginModal{
+
+        position:fixed;
+
+        inset:0;
+
+        background:rgba(0,0,0,.65);
+
+        display:none;
+
+        justify-content:center;
+
+        align-items:center;
+
+        z-index:10000;
+
+    }
+
+    #loginModal.activo{
+
+        display:flex;
+
+    }
+
+    .login{
+
+        width:380px;
+
+        max-width:90%;
+
+        background:rgba(255,255,255,.12);
+
+        backdrop-filter:blur(25px);
+
+        border-radius:25px;
+
+        padding:35px;
+
+        text-align:center;
+
+    }
+
+    .login h2{
+
+        margin-bottom:10px;
+
+    }
+
+    .login p{
+
+        margin-bottom:25px;
+
+    }
+
+    .login input{
+
+        width:100%;
+
+        padding:16px;
+
+        border:none;
+
+        border-radius:15px;
+
+        margin-bottom:20px;
+
+        outline:none;
+
+        background:rgba(255,255,255,.15);
+
+        color:white;
+
+        font-size:16px;
+
+    }
+
+    .login input::placeholder{
+
+        color:white;
+
+    }
+
+    .login button{
+
+        width:100%;
+
+        padding:15px;
+
+        margin-top:10px;
+
+        border:none;
+
+        border-radius:15px;
+
+        cursor:pointer;
+
+        font-size:16px;
+
+        background:#0077ff;
+
+        color:white;
+
+        transition:.3s;
+
+    }
+
+    .login button:hover{
+
+        transform:scale(1.03);
+
+    }
+
+    #errorLogin{
+
+        color:#ff4d4d;
+
+        margin-top:15px;
+
+        min-height:20px;
+
+    }
+
+    /* ===========================================
+            PANEL ADMIN
+    =========================================== */
+
+    #panelAdmin{
+
+        position:fixed;
+
+        inset:0;
+
+        background:rgba(0,0,0,.65);
+
+        display:none;
+
+        justify-content:center;
+
+        align-items:center;
+
+        z-index:11000;
+
+    }
+
+    #panelAdmin.activo{
+
+        display:flex;
+
+    }
+
+    .panel{
+
+        width:500px;
+
+        max-width:92%;
+
+        background:rgba(255,255,255,.12);
+
+        backdrop-filter:blur(25px);
+
+        border-radius:25px;
+
+        padding:30px;
+
+    }
+
+    .panel h2{
+
+        text-align:center;
+
+        margin-bottom:25px;
+
+    }
+
+    .panel input,
+    .panel textarea{
+
+        width:100%;
+
+        margin-bottom:18px;
+
+        padding:15px;
+
+        border:none;
+
+        border-radius:15px;
+
+        background:rgba(255,255,255,.15);
+
+        color:white;
+
+        outline:none;
+
+        font-size:15px;
+
+    }
+
+    .panel textarea{
+
+        height:120px;
+
+        resize:none;
+
+    }
+
+    .panel button{
+
+        width:100%;
+
+        padding:15px;
+
+        border:none;
+
+        border-radius:15px;
+
+        cursor:pointer;
+
+        color:white;
+
+        background:#0099ff;
+
+        margin-top:10px;
+
+        transition:.3s;
+
+    }
+
+    .panel button:hover{
+
+        transform:scale(1.03);
+
+    }
+
+    progress{
+
+        width:100%;
+
+        margin-top:20px;
+
+        height:12px;
+
+    }
+
+    /* ===========================================
+        REPRODUCTOR
+    =========================================== */
+
+    #reproductor{
+
+        position:fixed;
+
+        bottom:0;
+
+        left:0;
+
+        width:100%;
+
+        padding:15px 25px;
+
+        background:rgba(20,20,20,.55);
+
+        backdrop-filter:blur(20px);
+
+        display:flex;
+
+        justify-content:space-between;
+
+        align-items:center;
+
+        z-index:9000;
+
+    }
+
+    #player{
+
+        width:420px;
+
+        max-width:60%;
+
+    }
+
+    #tituloActual{
+
+        font-size:18px;
+
+    }
+
+    /* ===========================================
+        RESPONSIVE
+    =========================================== */
+
+    @media(max-width:768px){
+
+    .hero h1{
+
+        font-size:36px;
+
+    }
+
+    #buscar{
+
+        width:95%;
+
+    }
+
+    #player{
+
+        width:100%;
+
+        max-width:100%;
+
+    }
+
+    #reproductor{
+
+        flex-direction:column;
+
+        gap:12px;
+
+    }
+
+    .menu{
+
+        padding-top:70px;
+
+    }
+
+    }
